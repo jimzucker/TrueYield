@@ -5,9 +5,9 @@
 // (seconds, UTC midnight). Used to pre-fill the Distributions-tab
 // per-distribution ROC. See the project-roc-autofetch memory.
 //
-// As of: 2026-11-28
+// As of: 2026-12-01
 
-const String kRocHistoryAsOf = '2026-11-28';
+const String kRocHistoryAsOf = '2026-12-01';
 
 /// Ticker -> {payable-date epoch (s) -> return-of-capital %}.
 const Map<String, Map<int, double>> kRocByTickerByEpoch = {
@@ -366,6 +366,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1788134400: 0.0,
     1790726400: 0.0,
     1793318400: 0.0,
+    1795996800: 0.0,
   },
   'FBY': {
     1761264000: 26.3,
@@ -484,6 +485,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1788134400: 93.8,
     1790726400: 92.9,
     1793318400: 92.3,
+    1795996800: 93.0,
   },
   'FTQI': {
     1769731200: 100.0,
@@ -496,6 +498,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1788134400: 98.7,
     1790726400: 98.5,
     1793318400: 98.7,
+    1795996800: 98.9,
   },
   'GDXY': {
     1761264000: 93.8,

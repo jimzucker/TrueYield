@@ -5,9 +5,9 @@
 // are estimates; rerun the script to refresh. See the project-roc-autofetch
 // memory for the source/approach.
 //
-// As of: 2026-12-02
+// As of: 2026-12-03
 
-const String kRocDataAsOf = '2026-12-02';
+const String kRocDataAsOf = '2026-12-03';
 
 /// Ticker -> trailing return-of-capital %, used to auto-fill the ROC field
 /// when a known YieldMax fund is entered.
@@ -61,7 +61,7 @@ const Map<String, double> kRocByTicker = {
   'JEPI': 0.0,
   'JEPQ': 0.0,
   'JPMO': 29.9,
-  'KLIP': 87.5,
+  'KLIP': 100.0,
   'LFGY': 65.6,
   'LQDW': 18.1,
   'MAGY': 100.0,

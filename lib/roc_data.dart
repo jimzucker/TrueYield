@@ -5,9 +5,9 @@
 // are estimates; rerun the script to refresh. See the project-roc-autofetch
 // memory for the source/approach.
 //
-// As of: 2026-12-04
+// As of: 2026-12-05
 
-const String kRocDataAsOf = '2026-12-04';
+const String kRocDataAsOf = '2026-12-05';
 
 /// Ticker -> trailing return-of-capital %, used to auto-fill the ROC field
 /// when a known YieldMax fund is entered.
@@ -22,7 +22,7 @@ const Map<String, double> kRocByTicker = {
   'BRKC': 15.7,
   'BTCI': 94.2,
   'BUYW': 0.0,
-  'CHPY': 68.2,
+  'CHPY': 80.7,
   'CONY': 47.3,
   'CRCO': 85.9,
   'CRSH': 50.6,
@@ -46,7 +46,7 @@ const Map<String, double> kRocByTicker = {
   'GOOY': 49.3,
   'GPIQ': 72.0,
   'GPIX': 70.0,
-  'GPTY': 80.0,
+  'GPTY': 80.7,
   'HIYY': 55.0,
   'HOOY': 47.1,
   'HYGW': 20.6,
@@ -62,7 +62,7 @@ const Map<String, double> kRocByTicker = {
   'JEPQ': 0.0,
   'JPMO': 29.9,
   'KLIP': 100.0,
-  'LFGY': 65.6,
+  'LFGY': 66.9,
   'LQDW': 18.1,
   'MAGY': 100.0,
   'MARO': 57.9,
@@ -82,19 +82,19 @@ const Map<String, double> kRocByTicker = {
   'PLTY': 44.2,
   'PYPY': 67.1,
   'QDTE': 100.0,
-  'QDTY': 71.1,
+  'QDTY': 71.8,
   'QDVO': 97.6,
   'QQQI': 99.1,
   'QYLD': 98.9,
   'QYLG': 95.5,
   'RBLY': 72.8,
   'RDTE': 100.0,
-  'RDTY': 63.1,
+  'RDTY': 66.9,
   'RDYY': 61.6,
   'RYLD': 94.3,
   'SDTY': 59.3,
   'SLJY': 99.1,
-  'SLTY': 92.0,
+  'SLTY': 94.2,
   'SMCY': 16.1,
   'SNOY': 31.7,
   'SPYI': 96.2,
@@ -119,6 +119,6 @@ const Map<String, double> kRocByTicker = {
   'YETH': 100.0,
   'YLDW': 100.0,
   'YMAG': 34.2,
-  'YMAX': 34.9,
+  'YMAX': 30.7,
   'YQQQ': 31.2,
 };

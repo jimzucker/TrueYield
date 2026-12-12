@@ -5,9 +5,9 @@
 // (seconds, UTC midnight). Used to pre-fill the Distributions-tab
 // per-distribution ROC. See the project-roc-autofetch memory.
 //
-// As of: 2026-12-11
+// As of: 2026-12-12
 
-const String kRocHistoryAsOf = '2026-12-11';
+const String kRocHistoryAsOf = '2026-12-12';
 
 /// Ticker -> {payable-date epoch (s) -> return-of-capital %}.
 const Map<String, Map<int, double>> kRocByTickerByEpoch = {
@@ -64,6 +64,12 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791417600: 100.0,
     1792022400: 100.0,
     1792627200: 100.0,
+    1793232000: 75.0,
+    1793836800: 100.0,
+    1794441600: 71.4,
+    1795046400: 70.0,
+    1795737600: 70.0,
+    1796256000: 70.0,
   },
   'AIYY': {
     1761264000: 78.1,
@@ -448,6 +454,12 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791417600: 100.0,
     1792022400: 100.0,
     1792627200: 100.0,
+    1793232000: 35.0,
+    1793836800: 45.0,
+    1794441600: 45.0,
+    1795046400: 45.0,
+    1795737600: 45.0,
+    1796256000: 44.0,
   },
   'FIAT': {
     1761264000: 96.7,
@@ -1052,6 +1064,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1795132800: 100.0,
     1795737600: 100.0,
     1796342400: 100.0,
+    1796947200: 100.0,
   },
   'MARO': {
     1761264000: 0.0,
@@ -1199,6 +1212,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1786752000: 100.0,
     1789430400: 100.0,
     1792022400: 100.0,
+    1794700800: 100.0,
   },
   'OMAH': {1743120000: 95.8, 1745884800: 87.9},
   'PBP': {

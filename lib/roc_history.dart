@@ -5,9 +5,9 @@
 // (seconds, UTC midnight). Used to pre-fill the Distributions-tab
 // per-distribution ROC. See the project-roc-autofetch memory.
 //
-// As of: 2026-12-31
+// As of: 2027-01-01
 
-const String kRocHistoryAsOf = '2026-12-31';
+const String kRocHistoryAsOf = '2027-01-01';
 
 /// Ticker -> {payable-date epoch (s) -> return-of-capital %}.
 const Map<String, Map<int, double>> kRocByTickerByEpoch = {
@@ -378,6 +378,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1790726400: 0.0,
     1793318400: 0.0,
     1795996800: 0.0,
+    1798675200: 0.0,
   },
   'FBY': {
     1761264000: 26.3,
@@ -505,6 +506,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1790726400: 92.9,
     1793318400: 92.3,
     1795996800: 93.0,
+    1798675200: 90.0,
   },
   'FTQI': {
     1769731200: 100.0,
@@ -518,6 +520,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1790726400: 98.5,
     1793318400: 98.7,
     1795996800: 98.9,
+    1798675200: 97.7,
   },
   'GDXY': {
     1761264000: 93.8,
@@ -612,6 +615,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791331200: 64.0,
     1793923200: 0.0,
     1796601600: 42.0,
+    1799107200: 26.0,
   },
   'IAUI': {
     1750982400: 92.0,
@@ -711,6 +715,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791331200: 49.0,
     1793923200: 60.0,
     1796601600: 26.0,
+    1799107200: 23.0,
   },
   'IWMI': {
     1719446400: 100.0,
@@ -754,6 +759,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791331200: 4.0,
     1793923200: 0.0,
     1796601600: 14.0,
+    1799107200: 0.0,
   },
   'JEPI': {
     1593561600: 0.0,
@@ -929,6 +935,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1782777600: 100.0,
     1785456000: 100.0,
     1788134400: 100.0,
+    1790726400: 100.0,
     1793318400: 100.0,
   },
   'LFGY': {
@@ -985,6 +992,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791331200: 64.0,
     1793923200: 0.0,
     1796601600: 58.0,
+    1799107200: 38.0,
   },
   'MAGY': {
     1746748800: 100.0,
@@ -2169,6 +2177,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1791331200: 73.0,
     1793923200: 66.0,
     1796601600: 25.0,
+    1799107200: 35.0,
   },
   'TSLY': {
     1761264000: 56.7,
@@ -2715,6 +2724,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1796169600: 100.0,
     1796774400: 100.0,
     1797984000: 100.0,
+    1798588800: 100.0,
   },
   'YETH': {
     1727395200: 100.0,
@@ -2803,6 +2813,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1796169600: 100.0,
     1796774400: 100.0,
     1797984000: 100.0,
+    1798588800: 100.0,
   },
   'YLDW': {
     1767571200: 69.6,

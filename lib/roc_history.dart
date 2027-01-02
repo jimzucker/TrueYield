@@ -5,9 +5,9 @@
 // (seconds, UTC midnight). Used to pre-fill the Distributions-tab
 // per-distribution ROC. See the project-roc-autofetch memory.
 //
-// As of: 2027-01-01
+// As of: 2027-01-02
 
-const String kRocHistoryAsOf = '2027-01-01';
+const String kRocHistoryAsOf = '2027-01-02';
 
 /// Ticker -> {payable-date epoch (s) -> return-of-capital %}.
 const Map<String, Map<int, double>> kRocByTickerByEpoch = {
@@ -632,7 +632,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1779408000: 86.0,
     1781740800: 84.2,
   },
-  'IFLR': {1774915200: 0.0, 1782777600: 0.0, 1790726400: 0.0},
+  'IFLR': {1774915200: 0.0, 1782777600: 0.0, 1790726400: 0.0, 1798675200: 0.0},
   'IQQQ': {
     1715126400: 96.2,
     1717977600: 94.1,
@@ -840,6 +840,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1790812800: 0.0,
     1793577600: 0.0,
     1796083200: 0.0,
+    1798675200: 0.0,
   },
   'JEPQ': {
     1654041600: 0.0,
@@ -897,6 +898,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1790812800: 0.0,
     1793577600: 0.0,
     1796083200: 0.0,
+    1798675200: 0.0,
   },
   'JPMO': {
     1761264000: 0.0,
@@ -1081,6 +1083,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1796947200: 100.0,
     1797552000: 100.0,
     1798070400: 100.0,
+    1798675200: 100.0,
   },
   'MARO': {
     1761264000: 0.0,
@@ -1401,6 +1404,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1796860800: 100.0,
     1797984000: 100.0,
     1798502400: 100.0,
+    1798675200: 100.0,
   },
   'QDTY': {
     1766016000: 19.3,
@@ -1813,6 +1817,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1796860800: 100.0,
     1797984000: 100.0,
     1798502400: 100.0,
+    1798675200: 100.0,
   },
   'RDTY': {
     1766016000: 100.0,
@@ -2407,6 +2412,7 @@ const Map<String, Map<int, double>> kRocByTickerByEpoch = {
     1796860800: 100.0,
     1797984000: 100.0,
     1798502400: 100.0,
+    1798675200: 100.0,
   },
   'XOMO': {
     1761264000: 40.3,

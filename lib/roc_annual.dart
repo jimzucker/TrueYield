@@ -5,7 +5,7 @@
 // that year's 19a-1 estimates. The app applies this single figure to a
 // finished year and the live per-distribution values to the current one.
 //
-// As of: 2027-01-01
+// As of: 2027-01-02
 
 /// Ticker -> {completed calendar year -> return-of-capital %}.
 const Map<String, Map<int, double>> kRocAnnualByTickerYear = {
@@ -46,6 +46,7 @@ const Map<String, Map<int, double>> kRocAnnualByTickerYear = {
   'HOOY': {2025: 48.5},
   'HYGW': {2026: 25.6},
   'IAUI': {2025: 90.9, 2026: 87.4},
+  'IFLR': {2026: 0.0},
   'IQQQ': {2024: 96.0, 2025: 94.6, 2026: 92.0},
   'ISPY': {2024: 91.8, 2025: 85.7, 2026: 86.6},
   'ITWO': {2025: 89.9, 2026: 91.1},
